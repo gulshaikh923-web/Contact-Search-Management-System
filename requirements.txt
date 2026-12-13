@@ -1,0 +1,9 @@
+# Contact Search Management System - Dependencies
+#
+# All core technologies used in this project are included in the
+# Python Standard Library (Python 3.10+ recommended):
+#   - tkinter  (Graphical User Interface)
+#   - sqlite3  (Persistent SQLite database storage)
+#   - unittest (Automated unit testing framework)
+#
+# No external third-party packages are required.

@@ -1,0 +1,2 @@
+# Placeholder to keep the data directory tracked in version control.
+# SQLite database files created at runtime are ignored via .gitignore.
