@@ -1,13 +1,11 @@
 # Contact Search Management System
 
 A university-level Data Structures & Algorithms (DSA) desktop application built with **Python**, **Tkinter**, and **SQLite** to demonstrate practical applications of fundamental data structures and algorithms in a real-world contact management and search system.
+## Student Information
 
-## Group Members
-
-| # | Name | Roll Number |
-|---|------|-------------|
-| 1 | Ghulam Qadir | 075 |
-| 2 | Gul Mohammad | 097 |
+| Name | CMS ID |
+|---|---|
+| Gul Muhammad | BAI-25F-097 |
 
 ## Technology Stack
 
